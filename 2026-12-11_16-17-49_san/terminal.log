@@ -1,0 +1,491 @@
+2026-12-11 16:17:49 [SESSION] === Session started: label=san dir=/home/rpi5/Desktop/gps_denied/drone-vio-bridge/SAN/logs/2026-12-11_16-17-49_san ===
+2026-12-11 16:17:49,427 [INFO] grid_mission.ir_filter: IR Filter pulse started (5.0s): GPIO22=HIGH, GPIO23=LOW -> target=ir_filter_on
+2026-12-11 16:17:49,430 [INFO] src.vio.simple_vo: Scaled camera intrinsics from 640x480 -> 320x240 (fx=483.6, fy=485.4)
+2026-12-11 16:17:49,430 [INFO] src.vio.simple_vo: Using SimpleVO (scale_source=rangefinder, yaw_source=fc_attitude)
+2026-12-11 16:17:49,430 [INFO] src.vio.simple_vo: SimpleVO initialized (scale_source=rangefinder, min_alt=0.20m, bench_h=None)
+2026-12-11 16:17:49,439 [INFO] src.bridges.mavlink_bridge: MAVLink bridge: connecting to /dev/ttyACM0 @ 115200 baud
+2026-12-11 16:17:49,453 [INFO] src.bridges.mavlink_bridge: MAVLink receiver thread started
+2026-12-11 16:17:49,454 [INFO] src.bridges.mavlink_bridge: MAVLink: waiting for ArduPilot heartbeat...
+2026-12-11 16:17:49,454 [INFO] src.bridges.mavlink_bridge: MAVLink bridge started (bidirectional telemetry + vision feed)
+2026-12-11 16:17:49,455 [INFO] src.bridges.mavlink_bridge: MAVLink: ArduPilot heartbeat received (sysid=1)
+2026-12-11 16:17:49,455 [INFO] src.sensors.imu: MAVLink IMU backend active @ 50 Hz
+2026-12-11 16:17:49,456 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:17:49,456 [INFO] src.sensors.rangefinder: Connecting to TFMini LiDAR on /dev/ttyAMA2...
+2026-12-11 16:17:49,456 [INFO] src.sensors.rangefinder: TFMini LiDAR reader started on /dev/ttyAMA2 @ 115200 baud
+2026-12-11 16:17:49,457 [INFO] src.sensors.camera: Opening USB camera /dev/video0 using CAP_V4L2 backend
+2026-12-11 16:17:49,458 [INFO] src.sensors.rangefinder: Connected to TFMini LiDAR on /dev/ttyAMA2
+2026-12-11 16:17:49,468 [INFO] src.bridges.mavlink_bridge: Applied ArduPilot slow-flight safety caps (all modes): horiz=0.30m/s, vert=0.25m/s, max_tilt=6 deg
+2026-12-11 16:17:49,469 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:17:49,472 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:17:49,472 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:17:49,472 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:17:49,472 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:17:49,473 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:17:49,473 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:17:49,473 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:17:49,473 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:17:49,476 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:17:49,555 [INFO] src.bridges.mavlink_bridge: MAVLink: connection established with ArduPilot (sysid=1)
+2026-12-11 16:17:50,482 [INFO] src.sensors.camera: USB camera /dev/video0 started (320x240 @ 30 Hz, MJPG)
+2026-12-11 16:17:50,483 [INFO] san.ui: SAN UI running at http://0.0.0.0:5003
+2026-12-11 16:17:50,485 [INFO] san: SAN Hardware ready! Open http://<rpi-ip>:5003
+2026-12-11 16:17:50,763 [INFO] src.vio.simple_vo: VIO initial yaw aligned to FC heading: 19.9 deg
+2026-12-11 16:17:51,568 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] EKF3 IMU2 is using external nav data
+2026-12-11 16:17:51,569 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] EKF3 IMU2 initial pos NED = -0.0,0.2,-0.2 (m)
+2026-12-11 16:17:51,569 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] EKF3 IMU2 initial vel NED = -0.0,0.0,0.0 (m/s)
+2026-12-11 16:17:51,573 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] EKF3 IMU0 is using external nav data
+2026-12-11 16:17:51,574 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] EKF3 IMU0 initial pos NED = -0.0,0.0,-0.2 (m)
+2026-12-11 16:17:51,574 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] EKF3 IMU0 initial vel NED = -0.0,0.0,0.0 (m/s)
+2026-12-11 16:17:51,580 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] EKF3 IMU1 is using external nav data
+2026-12-11 16:17:51,580 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] EKF3 IMU1 initial pos NED = -0.0,0.1,-0.2 (m)
+2026-12-11 16:17:51,581 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] EKF3 IMU1 initial vel NED = -0.0,0.0,0.0 (m/s)
+2026-12-11 16:17:51,996 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:17:54,428 [INFO] grid_mission.ir_filter: IR Filter pulse complete -> GPIO_A=LOW, GPIO_B=LOW | state=ir_filter_on
+2026-12-11 16:17:59,474 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:17:59,478 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:17:59,479 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:17:59,479 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:17:59,484 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:17:59,484 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:17:59,485 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:17:59,485 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:17:59,485 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:17:59,485 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:06,999 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:18:09,481 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:18:09,497 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:09,498 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:09,502 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:09,507 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:09,509 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:09,511 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:09,512 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:09,512 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:09,515 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:19,505 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:18:19,510 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:19,511 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:19,511 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:19,511 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:19,511 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:19,514 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:19,514 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:19,514 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:19,514 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:22,098 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:18:29,528 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:18:29,534 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:29,535 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:29,539 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:29,540 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:29,540 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:29,540 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:29,540 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:29,541 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:29,541 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:37,199 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:18:39,553 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:18:39,557 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:39,560 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:39,560 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:39,560 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:39,560 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:39,560 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:39,560 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:39,560 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:39,561 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:49,575 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:18:49,579 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:49,584 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:49,584 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:49,585 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:49,586 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:49,586 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:49,586 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:49,586 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:49,586 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:52,300 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:18:54,375 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=179 -> ACCEPTED (0)
+2026-12-11 16:18:54,375 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=178 -> ACCEPTED (0)
+2026-12-11 16:18:54,378 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=400 -> ACCEPTED (0)
+2026-12-11 16:18:54,378 [WARNING] src.bridges.mavlink_bridge: [FC STATUSTEXT] Warning: Arming Checks Disabled
+2026-12-11 16:18:54,378 [WARNING] src.bridges.mavlink_bridge: [FC STATUSTEXT] Terrain: clamping offset 49 to 30
+2026-12-11 16:18:55,477 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=22 -> ACCEPTED (0)
+2026-12-11 16:18:59,601 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:18:59,606 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:59,607 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:59,607 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:59,607 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:59,607 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:59,609 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:59,610 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:59,610 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:18:59,610 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:02,224 [INFO] san.controller: SAN initial pose localized: (0.49m, 2.17m) yaw=82.0deg (inl=24) -> AWAITING_TARGET
+2026-12-11 16:19:09,626 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:19:09,633 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:09,634 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:09,634 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:09,634 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:09,634 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:09,634 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:09,634 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:09,634 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:09,635 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:11,962 [INFO] san.controller: SAN commanded yaw rotation to FC heading 306.2 deg
+2026-12-11 16:19:11,967 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=115 -> ACCEPTED (0)
+2026-12-11 16:19:16,852 [INFO] san.controller: SAN WP 1/6 reached (dist=0.35m)
+2026-12-11 16:19:19,023 [INFO] san.controller: SAN WP 2/6 reached (dist=0.34m)
+2026-12-11 16:19:19,653 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:19:19,660 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:19,660 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:19,661 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:19,661 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:19,661 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:19,661 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:19,663 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:19,664 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:19,664 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:20,093 [INFO] san.controller: SAN 5.0s update: hovering stationary 1.2s before image match...
+2026-12-11 16:19:22,826 [INFO] san.controller: SAN WP 3/6 reached (dist=0.35m)
+2026-12-11 16:19:22,827 [INFO] san.controller: SAN commanded yaw rotation to FC heading 36.2 deg
+2026-12-11 16:19:22,829 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=115 -> ACCEPTED (0)
+2026-12-11 16:19:26,024 [INFO] san.controller: SAN WP 4/6 reached (dist=0.35m)
+2026-12-11 16:19:26,293 [INFO] san.controller: SAN 5.0s update: hovering stationary 1.2s before image match...
+2026-12-11 16:19:29,665 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:19:29,672 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:29,672 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:29,672 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:29,674 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:29,675 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:29,675 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:29,675 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:29,675 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:29,675 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:31,693 [INFO] san.controller: SAN WP 5/6 reached (dist=0.35m)
+2026-12-11 16:19:32,494 [INFO] san.controller: SAN 5.0s update: hovering stationary 1.2s before image match...
+2026-12-11 16:19:37,558 [INFO] san.controller: SAN WP 6/6 reached (dist=0.20m)
+2026-12-11 16:19:37,559 [INFO] san.controller: Final waypoint reached — braking & hovering 1.2s to verify landing spot via SAN (tol=0.25m)
+2026-12-11 16:19:39,697 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:19:39,701 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:39,702 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:39,704 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:39,704 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:39,704 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:39,704 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:39,705 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:39,705 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:39,705 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:40,359 [INFO] san.controller: Landing spot SAN verified within tol: (3.63m, 4.24m) err=0.16m <= 0.25m (inl=56)
+2026-12-11 16:19:40,360 [INFO] san.controller: Landing spot verified — descending in GUIDED with XY hold to 0.45m
+2026-12-11 16:19:45,758 [INFO] san.controller: GUIDED pre-descent complete (alt=0.50m) — commanding final NAV_LAND!
+2026-12-11 16:19:45,762 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=21 -> ACCEPTED (0)
+2026-12-11 16:19:46,958 [INFO] san.controller: SAN Mission COMPLETED: landed at target!
+2026-12-11 16:19:49,207 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:19:49,726 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:19:49,733 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:49,733 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:49,736 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:49,736 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:49,736 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:49,736 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:49,736 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:49,736 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:49,736 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:59,755 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:19:59,763 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:59,763 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:59,764 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:59,764 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:59,764 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:59,767 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:59,767 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:59,767 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:19:59,767 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:04,209 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:20:09,786 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:20:09,792 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:09,795 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:09,796 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:09,798 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:09,799 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:09,800 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:09,802 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:09,802 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:09,804 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:19,209 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:20:19,819 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:20:19,825 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:19,827 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:19,828 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:19,828 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:19,828 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:19,828 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:19,828 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:19,828 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:19,829 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:22,584 [WARNING] san.controller: SAN LAND triggered: Operator Land pressed
+2026-12-11 16:20:22,589 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=21 -> ACCEPTED (0)
+2026-12-11 16:20:22,593 [INFO] san.controller: SAN Mission COMPLETED: landed at target!
+2026-12-11 16:20:29,828 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:20:29,833 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:29,834 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:29,834 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:29,834 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:29,836 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:29,837 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:29,837 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:29,837 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:29,837 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:34,210 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:20:39,838 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:20:39,845 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:39,846 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:39,846 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:39,846 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:39,846 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:39,846 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:39,846 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:39,846 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:39,847 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:49,851 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:20:49,860 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:49,860 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:49,860 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:49,860 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:49,860 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:49,861 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:49,861 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:49,861 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:49,861 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:50,211 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:20:59,884 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:20:59,890 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:59,891 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:59,892 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:59,896 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:59,896 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:59,896 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:59,896 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:59,896 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:20:59,896 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:05,212 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:21:09,907 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:21:09,914 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:09,914 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:09,914 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:09,914 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:09,914 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:09,915 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:09,917 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:09,918 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:09,918 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:19,915 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:21:19,918 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:19,923 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:19,924 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:19,924 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:19,924 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:19,924 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:19,924 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:19,924 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:19,924 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:21,211 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:21:29,936 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:21:29,942 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:29,943 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:29,943 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:29,943 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:29,944 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:29,944 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:29,946 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:29,946 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:29,946 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:36,214 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:21:39,948 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:21:39,957 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:39,959 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:39,960 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:39,960 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:39,960 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:39,960 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:39,960 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:39,960 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:39,960 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:49,977 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:21:49,988 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:49,990 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:49,991 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:49,991 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:49,992 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:49,992 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:49,993 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:49,993 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:49,994 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:21:52,214 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:22:00,016 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:22:00,023 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:00,023 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:00,023 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:00,023 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:00,024 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:00,024 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:00,024 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:00,024 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:00,024 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:07,214 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:22:10,041 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:22:10,047 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:10,047 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:10,048 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:10,048 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:10,048 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:10,049 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:10,049 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:10,050 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:10,050 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:20,066 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:22:20,070 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:20,074 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:20,075 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:20,075 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:20,075 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:20,075 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:20,076 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:20,076 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:20,076 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:22,216 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:22:30,092 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:22:30,100 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:30,100 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:30,100 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:30,100 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:30,101 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:30,101 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:30,101 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:30,101 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:30,101 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:38,216 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:22:40,122 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:22:40,128 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:40,128 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:40,128 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:40,128 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:40,129 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:40,129 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:40,132 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:40,132 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:40,132 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:50,149 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:22:50,158 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:50,158 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:50,158 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:50,158 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:50,158 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:50,158 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:50,159 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:50,159 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:50,159 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:22:53,217 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:23:00,156 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:23:00,162 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:00,165 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:00,165 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:00,165 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:00,165 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:00,166 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:00,166 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:00,166 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:00,166 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:09,218 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:23:10,183 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:23:10,188 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:10,189 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:10,189 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:10,189 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:10,189 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:10,192 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:10,192 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:10,193 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:10,193 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:20,211 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:23:20,218 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:20,218 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:20,221 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:20,221 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:20,221 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:20,222 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:20,222 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:20,222 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:20,222 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:25,217 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:23:30,241 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:23:30,250 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:30,250 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:30,250 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:30,250 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:30,251 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:30,251 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:30,251 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:30,251 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:30,251 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:40,272 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:23:40,276 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:40,276 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:40,284 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:40,286 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:40,289 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:40,290 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:40,290 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:40,290 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:40,290 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:41,218 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:23:50,277 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:23:50,289 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:50,290 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:50,291 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:50,293 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:50,295 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:50,298 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:50,298 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:50,298 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:50,299 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:23:54,314 [WARNING] src.sensors.rangefinder: TFMini reading rejected (dist=0.00m, strength=94, min_strength=100)
+2026-12-11 16:23:57,216 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:23:59,322 [WARNING] src.sensors.rangefinder: TFMini reading rejected (dist=655.35m, strength=81, min_strength=100)
+2026-12-11 16:24:00,316 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:24:00,324 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:00,324 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:00,324 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:00,324 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:00,324 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:00,325 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:00,325 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:00,325 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:00,325 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:04,329 [WARNING] src.sensors.rangefinder: TFMini reading rejected (dist=655.35m, strength=12, min_strength=100)
+2026-12-11 16:24:10,344 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:24:10,350 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:10,350 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:10,351 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:10,351 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:10,351 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:10,354 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:10,354 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:10,354 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:10,355 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:12,219 [INFO] src.bridges.mavlink_bridge: [FC STATUSTEXT] Field Elevation Set: 0m
+2026-12-11 16:24:20,376 [INFO] src.bridges.mavlink_bridge: Requesting telemetry streams from FC (sysid=1) @ 50 Hz...
+2026-12-11 16:24:20,382 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:20,384 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:20,384 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:20,385 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:20,385 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:20,385 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:20,385 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:20,386 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:20,386 [INFO] src.bridges.mavlink_bridge: [FC ACK] cmd=511 -> ACCEPTED (0)
+2026-12-11 16:24:22,689 [INFO] san: Shutting down SAN…
+2026-12-11 16:24:22,707 [INFO] src.sensors.imu: MAVLink IMU backend stopped
+2026-12-11 16:24:22,720 [INFO] src.bridges.mavlink_bridge: MAVLink bridge stopped
+2026-12-11 16:24:22 [SESSION] Closed: rows=5978, frames=3880, duration=393.3s
